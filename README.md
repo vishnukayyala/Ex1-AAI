@@ -107,19 +107,9 @@ print(probs(df, child='RainTomorrow', parent1='Humidity3pmCat', parent2='WindGus
 ```
 
 ## Output:
-#### Variable bands:
-
-<img src="https://github.com/user-attachments/assets/dc25a613-60ba-4149-bf95-1cf7f06b6eca" width=75%>
-
-
-#### Graph:
-
-<img src="https://github.com/user-attachments/assets/894c7cd8-ccae-4c74-9de6-b712ff345b6c" width=50%>
-
-<img src="https://github.com/user-attachments/assets/af77c6d1-9c1b-4349-8287-8dc2304ad5bb" width=50%>
-
-
+<img width="635" height="640" alt="714339039-1fea9b1a-38cb-4065-9f63-18698d3320be" src="https://github.com/user-attachments/assets/74616748-364b-4a9d-b179-fbcf250a867c" />
+<img width="690" height="455" alt="714339638-9cdf60a8-4130-47b3-a2bd-696d44390791" src="https://github.com/user-attachments/assets/0a7eb280-5750-4cf5-a6e4-b49664d55bf1" />
+<img width="1447" height="212" alt="714339829-4906256c-04d1-4b88-9412-f6351e243d5c" src="https://github.com/user-attachments/assets/6782e560-a42e-4736-a13c-803021a61363" />
 
 ## Result:
    Thus a Bayesian Network is generated using Python
-
